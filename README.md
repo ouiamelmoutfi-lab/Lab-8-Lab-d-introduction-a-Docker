@@ -34,3 +34,9 @@ docker exec -it nginx-env /bin/bash
 ![Docker CLI et structure](captures/01-docker-version-et-fichiers.png)
 
 > **Remarque :** Docker Desktop n'était pas démarré sur ce poste lors de la génération. Les commandes d'exécution (`docker run`, `docker ps`, `docker logs`, `http://localhost:8080`–`8083`) doivent être exécutées une fois Docker Desktop démarré.
+
+## Captures GitHub réelles
+
+**Page principale du dépôt GitHub.**
+
+![Dépôt GitHub](captures/02-github-repo.png)
